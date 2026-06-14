@@ -28,16 +28,16 @@
     "chai-as-promised": "^7.1.1",
     "chai-bn": "^0.1.1",
     "commander": "6.2.1",
-    "eth-gas-reporter": "^0.2.12",
+    "eth-gas-reporter": "^0.2.27",
     "ethereumjs-abi": "0.6.8",
-    "ethereumjs-util": "6.2.0",
-    "ganache-cli": "^6.6.0",
+    "ethereumjs-util": "6.2.1",
+    "ganache-cli": "^6.12.2",
     "mochawesome": "^3.1.1",
-    "node-fetch": "^2.6.0",
+    "node-fetch": "^2.6.7",
     "solc": "0.5.10",
-    "solhint": "^2.0.0",
-    "solidity-coverage": "^0.6.7",
-    "truffle": "^5.0.43",
-    "web3": "^1.2.1"
+    "solhint": "^6.2.1",
+    "solidity-coverage": "^0.8.17",
+    "truffle": "^5.11.5",
+    "web3": "^4.16.0"
   }
 }
